@@ -1,0 +1,124 @@
+@import url("https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Jost:ital,wght@0,100..900;1,100..900&family=Oswald:wght@200..700&family=Vidaloka&display=swap");
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100%;
+  width: 100%;
+}
+
+main {
+  width: 100%;
+  height: 100%;
+  background-color: #f5f5f5;
+  position: relative;
+  overflow: hidden;
+}
+main nav {
+  width: 100%;
+  padding: 0rem 4rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: relative; /* create a stacking context */
+  z-index: 9999 !important;
+  pointer-events: auto !important;
+}
+main nav img {
+  width: 6rem;
+}
+main nav .menu {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 5rem;
+  color: black;
+}
+main nav .menu a {
+  font-size: 1.2rem;
+  text-decoration: none;
+  font-family: "Jost", sans-serif;
+  color: #000000;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  cursor: pointer;
+}
+main .text-cont {
+  width: 100%;
+  height: 100%;
+  display: flex;
+}
+main .text-cont .left {
+  width: 100%;
+  height: 100%;
+}
+main .text-cont .left .women {
+  width: 45%;
+  position: absolute;
+  left: -19%;
+  top: -10%;
+  z-index: 10;
+}
+main .text-cont .center {
+  width: 100%;
+  height: 100%;
+}
+main .text-cont .center .top {
+  display: flex;
+  justify-content: space-between;
+  position: relative;
+}
+main .text-cont .center .top h1 {
+  font-size: 21rem;
+  left: -69%;
+  top: -13%;
+  font-family: "Vidaloka", serif;
+  color: #dadada;
+  position: absolute;
+  z-index: 2;
+}
+main .text-cont .center .top .nike {
+  margin-left: 5%;
+}
+main .text-cont .center .top .nike h2 {
+  font-size: 13rem;
+  font-family: "Barlow Condensed", sans-serif;
+  text-transform: uppercase;
+  font-style: oblique 45deg;
+  font-weight: bold;
+  letter-spacing: -7px;
+}
+main .text-cont .center .top .nike h5 {
+  font-size: 2rem;
+  text-transform: uppercase;
+  font-style: italic;
+  font-family: "Jost", sans-serif;
+  letter-spacing: -1px;
+  margin-top: -1%;
+}
+main .text-cont .center .bottom {
+  margin-left: -20%;
+  margin-top: 10%;
+}
+main .text-cont .center .bottom h5 {
+  font-size: 1.8rem;
+  font-family: "Jost", sans-serif;
+  text-transform: uppercase;
+}
+main .text-cont .center .bottom p {
+  width: 65%;
+  font-family: "Jost", sans-serif;
+}
+main .text-cont .right {
+  width: 100%;
+  height: 100%;
+}
+main .text-cont .right .shoe {
+  width: 125%;
+  margin-left: -29%;
+  margin-top: -15%;
+}/*# sourceMappingURL=style.css.map */
